@@ -303,56 +303,9 @@ To add Docjure to a project using the Clojure CLI tools, add the dependency to y
 {:deps {dk.ative/docjure {:mvn/version "1.21.0"}}}
 ```
 
-## Installation for Contributors
-You need to install the Leiningen build tool to build the library.
-You can get it here: [Leiningen](http://github.com/technomancy/leiningen)
-
-The library uses the Apache POI library which will be downloaded by
-the "lein deps" command.
-
-Then build the library:
-
-     lein deps
-     lein compile
-     lein test
-
-To run the tests on all supported Clojure versions use:
-
-    lein all test
-
-To check for security issues use:
-
-    lein nvd check
-
-To check for new versions of dependencies:
-
-    lein ancient
-
-To run the static analysis of the code:
-
-    lein clj-kondo
-
-
-### Releasing to Clojars
-When releasing a version to Clojars you must provide your user-name. The password is a deployment token, not your normal password. You can generate this by logging into Clojars. These tokens have an expiration date so if it does not work, log in a check if you need a new token.
-
-
-```
-    lein deploy clojars
-```
-
-You also need a GPG key to sign the releases.
-
-These also expire, and must be periodically renewed. You can check your keys and their status like this:
-
-
-```
-    gpg --list-keys
-```
-
-See also `lein help deploy` and `lein help gpg`.
-
-Remember to tag releases in git. You can list the tags with `git tag -n` and tag with `git tag -a TAGNAME -m 'Tag comment'`.
+## Contributing
+For instructions on building, testing, and releasing Docjure, see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 
 ## Build Status
