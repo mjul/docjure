@@ -1,5 +1,9 @@
 # CHANGELOG for Docjure
 
+## Version 1.23.0
+* Upgraded to Clojure 1.12.7
+* Upgraded to Apache POI 6.0.0
+
 ## Version 1.22.0
 * Upgraded to Apache POI 5.4.1 (fixes CVE-2025-31672)
 
